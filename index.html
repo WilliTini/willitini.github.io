@@ -15,7 +15,7 @@
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             line-height: 1.6;
             color: #333;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #4fa8e8 0%, #2196f3 100%);
             min-height: 100vh;
         }
         
@@ -83,7 +83,7 @@
             background: #f8f9fa;
             border-radius: 10px;
             padding: 1.5rem;
-            border-left: 4px solid #667eea;
+            border-left: 4px solid #2196f3;
             transition: transform 0.3s ease;
         }
         
@@ -97,6 +97,23 @@
             margin-bottom: 0.5rem;
         }
         
+        .project-link {
+            display: inline-block;
+            margin-top: 1rem;
+            padding: 8px 16px;
+            background: #2196f3;
+            color: white;
+            text-decoration: none;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+        }
+        
+        .project-link:hover {
+            background: #1976d2;
+            transform: translateY(-2px);
+        }
+        
         .links {
             display: flex;
             justify-content: center;
@@ -107,7 +124,7 @@
         .btn {
             display: inline-block;
             padding: 12px 24px;
-            background: linear-gradient(45deg, #667eea, #764ba2);
+            background: linear-gradient(45deg, #2196f3, #1976d2);
             color: white;
             text-decoration: none;
             border-radius: 25px;
@@ -153,8 +170,7 @@
             <section class="section">
                 <h2>About Me</h2>
                 <p>
-                    Hello! I'm a passionate developer who loves creating innovative solutions and sharing knowledge with the community. 
-                    This is my personal GitHub Pages site where I showcase my projects and share my journey in the world of technology.
+                    Hi! I'm Willi, a computer science student at the University of Bari. This is my "showcase" portfolio of my favorite projects (at least the ones I can show).
                 </p>
             </section>
             
@@ -162,8 +178,9 @@
                 <h2>Featured Projects</h2>
                 <div class="projects-grid">
                     <div class="project-card">
-                        <h3>Project One</h3>
-                        <p>A brief description of your first project. This could be a web application, mobile app, or any other cool project you've worked on.</p>
+                        <h3>Don't Joke About Revenge</h3>
+                        <p>This is my favorite project I've worked on. It's a fighting game (a Beat 'em up) created and developed by me and my collegue and friend Michele Tondi using Godot Engine.</p>
+                        <a href="https://github.com/willitini/DontJokeAboutRevenge" class="project-link" target="_blank">View Repository</a>
                     </div>
                     <div class="project-card">
                         <h3>Project Two</h3>
